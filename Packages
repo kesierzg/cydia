@@ -1,0 +1,15 @@
+Package: pl.kesierzg.lubikalegacy
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: firmware (>= 6.0)
+Filename: debs/pl.kesierzg.lubikalegacy_1.1_iphoneos-arm.deb
+Size: 98202
+MD5sum: 4de45ab25e9f049d1e92b2b7862daa9d
+SHA1: a880608dc2700af45df2a396b9b606672fff896c
+SHA256: 03243535a4f9852401a19ef3fc7288c273339ca4fe76199d612a91d67fd67832
+Section: Utilities
+Description: Lubika for legacy iOS devices
+Author: kesierzg
+Name: LubikaLegacy
+

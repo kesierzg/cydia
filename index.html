@@ -1,0 +1,177 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Home · Cydia</title>
+<link rel="stylesheet" type="text/css" href="menes/style.css">
+<meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+
+
+<script type="text/javascript">
+
+var badge = function (name) {
+    var node = document.getElementById('badge-' + name);
+    if (node == null)
+        return;
+    node.parentNode.removeChild(node);
+    return true;
+};
+
+</script><style type="text/css">
+
+badge {
+    display: inline-block;
+    /* XXX: add border-image */
+    border-width: 0 10;
+    min-height: 23px;
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 2px;
+    color: white;
+    text-align: center;
+}
+
+
+
+fieldset > a > div {
+    position: relative;
+}
+
+badge {
+    position: absolute;
+    top: -7px;
+    right: 0px;
+}
+
+</style>
+
+    <script type="text/javascript" src="menes/menes.js"></script>
+<script type="text/javascript">
+    if (typeof cydia != "undefined") {
+        if (typeof cydia.localize != "undefined") {
+            document.addEventListener("DOMContentLoaded", function () {
+    var results = document.evaluate("//*[@localize]", document, null, XPathResult.ANY_TYPE, null);
+    var result, nodes = [];
+    while (result = results.iterateNext())
+        nodes.push(result);
+    for (var index in nodes) {
+        var node = nodes[index];
+        var key = node.getAttribute('localize');
+        var value = cydia.localize(key, node.innerHTML);
+        if (node.nodeName == 'TITLE')
+            document.title = value;
+        else
+            node.innerHTML = value;
+    }
+});
+
+
+            var format = function (id, format, arguments) {
+                var value = cydia.format(format, arguments);
+                var element = document.getElementById(id);
+                if (element != null)
+                    element.innerHTML = value;
+            };
+
+            document.title = cydia.localize("HOME", "Home") + " · Cydia";
+
+            document.addEventListener("DOMContentLoaded", function () {
+                var welcome = document.getElementById("welcome");
+                welcome.innerHTML = cydia.localize("WELCOME_TO_CYDIA", "Welcome to Cydia™").replace("™", "<sup>&#0153;</sup>");
+            });
+        }
+    }
+</script><style type="text/css">
+
+label.advertisement {
+    margin: 0;
+    margin-bottom: -3px;
+    padding: 0;
+    font-size: smaller;
+    line-height: 1em;
+    text-align: center;
+}
+
+/* XXX: Bug?! */
+panel > fieldset > a.half {
+    margin-right: -4px;
+}
+
+/* XXX: Temporary {{{ */
+fieldset > a.half > img.icon + div {
+    width: 79px;
+}
+
+panel > fieldset > a.left {
+    border-bottom: 1px solid #999999;
+}
+
+panel > fieldset > a.left:nth-last-child(2) {
+    border-bottom: 0;
+}
+/* }}} */
+
+a.panel {
+    color: #586c90;
+    font-weight: bold;
+    text-shadow: rgba(255, 255, 255, 0.75) 1px 1px 0;
+}
+
+panel > div#version {
+    color: #4d4d70;
+    font-size: 12px;
+    margin-bottom: 9px;
+    margin-top: -3px;
+    text-align: center;
+}
+
+
+.badge {
+    display: none;
+}
+
+
+
+panel > fieldset > a.verbose > div > label + label {
+    font-size: 10px;
+    margin-top: -5px;
+    margin-bottom: -5px;
+    text-align: center;
+}
+
+
+</style></head><body class="pinstripe">
+
+<panel>
+
+    <fieldset style="background-color: transparent; border: none; margin: -4px 10px -14px 10px">
+        <div>
+            <div style="float: right; margin-top: 20px; text-align: center; width: 200px">
+                <span style="font-size: 20px" id="welcome">kesierzg's repo</span><br>
+            </div>
+
+            <img src="icon/frog.png" style="vertical-align: middle" width="59" height="60">
+        </div>
+    </fieldset>
+
+    <fieldset style="background-color: #eefff0">
+
+        <a href="cydia://url/https://cydia.saurik.com/api/share#?source=http://kesierzg.pl/repo" style="color: #880000"><label id="cydia">Add to Cydia</label></a>
+
+        <a href="zbra://sources/add/https://kesierzg.pl/repo"><label id="zebra">Add to Zebra</label></a>
+    </fieldset>
+
+    <label localize="USER_GUIDES">User Guides</label>
+    <fieldset>
+        <a href="http://cydia.saurik.com/questions.html"><label localize="FREQUENTLY_ASKED_QUESTIONS">Frequently Asked Questions</label></a>
+        <a href="http://cydia.saurik.com/copying.html"><label>Copying Files to/from Device</label></a>
+        <a href="http://cydia.saurik.com/openssh.html"><label>OpenSSH Access How-To</label></a>
+        <a href="http://cydia.saurik.com/password.html"><label>Root Password How-To</label></a>
+    </fieldset>
+
+    <fieldset>
+        <a href="http://cydia.saurik.com/credits.html"><label id="credits">Credits / Thank You</label></a>
+    </fieldset>
+
+</panel>
+
+</body></html>
