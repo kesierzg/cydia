@@ -32,4 +32,4 @@ xz -kf Packages 2>/dev/null || true
 	done
 } > Release
 
-echo "Gotowe: $(grep -c '^Package:' Packages || true) paczek w indeksie."
+echo "Done: $(grep -c '^Package:' Packages || true) packages."
