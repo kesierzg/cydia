@@ -1,3 +1,18 @@
+Package: pl.kesierzg.inpostlegacy
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: firmware (>= 6.0)
+Filename: debs/pl.kesierzg.inpostlegacy_1.3_iphoneos-arm.deb
+Size: 250402
+MD5sum: 59c409136412cfccc2a6a6b94106cf22
+SHA1: 67d4aa0909a933c047f092db20069fbf726ab86b
+SHA256: 57978faaedeba67f3186ed9e377c606a88ab40ee81c5fe47d2dcb85668c06c70
+Section: Utilities
+Description: InPost parcel tracking and pickup codes for legacy iOS devices
+Author: kesierzg
+Name: InPostLegacy
+
 Package: pl.kesierzg.lubikalegacy
 Version: 1.2
 Architecture: iphoneos-arm
