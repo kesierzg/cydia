@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: lubie placki
 MD5Sum:
- d17545e120637dd60001342fab2e56b2 945 Packages
- e7a8f022261a5c26c2ae9b1693d4c705 551 Packages.bz2
- e9a0a3a4644f7ff8b7931bca4573abd1 486 Packages.gz
- 06859ac4d5f2b6273ba8eb90e7a76dcd 560 Packages.xz
+ 4671bd8f7ffc380c95f672c3256bb46a 1934 Packages
+ 06e7c22c922da6feea42bf7b4a97e2f6 929 Packages.bz2
+ 2738d054ddfe83f6890864fa8ed49e2e 814 Packages.gz
+ ecc9ac67641f3646b5f7145637939ddb 884 Packages.xz
 SHA256:
- 4fee9b9434ef2fa9d16b8726e1efa255c08f98bc9109ae60244a3bce89f583dd 945 Packages
- 105146082498543c1cbfe0e6e15bb2d551b0ced363fdfe228ac70060fefc1489 551 Packages.bz2
- f3c1f4a28f8507b462a1e6f417680b1b919edaa3ccc5e81f93360a72d301bcab 486 Packages.gz
- 6009436747995bb6504064f005abbba1ca352f2188aae65138819fb2cd7eabae 560 Packages.xz
+ d6fda8aa66516cfe8e2b49cbebed3aec15cade7231fc0a42e54ed1bf303f8d4d 1934 Packages
+ ed70b75a620a1adecdffee5c02c9fb617f80e77c0bb522450525cf1f9465451c 929 Packages.bz2
+ fc39163c4964b676d277c0679777f10c0d67f971e920edb7e5d3c94f9a0411ef 814 Packages.gz
+ fccde4f375a93c07b63810f13df90bd32b737c76776bf0ffaf12f5a5ec2adbd7 884 Packages.xz
