@@ -76,6 +76,24 @@ Description: Better now-playing lockscreen for iOS 6: clock in the status bar, a
 Author: kesierzg
 Name: Uncovered
 
+Package: pl.kesierzg.uncovered
+Version: 1.0.3
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: mobilesubstrate, preferenceloader, firmware (>= 5.0), firmware (<< 7.0)
+Conflicts: pl.kesierzg.locktunes
+Replaces: pl.kesierzg.locktunes
+Provides: pl.kesierzg.locktunes
+Filename: debs/pl.kesierzg.uncovered_1.0.3_iphoneos-arm.deb
+Size: 24452
+MD5sum: a96ec7003e60745b1e972b0d27b03f11
+SHA1: 35a0d5c68c39ba23aad2e99370e9f82488a4b841
+SHA256: 9f0b7b51fd7cdd69f18865706c23591ca598d74ec613a6ed1383816958660744
+Section: Tweaks
+Description: Better now-playing lockscreen for iOS 5 and 6: clock in the status bar, a slim artist/title/album header so the artwork is not covered, and Music-style controls in place of slide to unlock on double-click Home. Works on iPhone, iPod touch and iPad.
+Author: kesierzg
+Name: Uncovered
+
 Package: pl.kesierzg.upnext
 Version: 1.0.0
 Architecture: iphoneos-arm
