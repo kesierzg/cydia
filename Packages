@@ -43,18 +43,51 @@ Description: Lubika for legacy iOS devices
 Author: kesierzg
 Name: LubikaLegacy
 
+Package: pl.kesierzg.nonewsforreal
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: ldid, firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/pl.kesierzg.nonewsforreal_1.0.0_iphoneos-arm.deb
+Size: 4872
+MD5sum: ca61fe7a13ecbf0f7a1b5431f2161908
+SHA1: 07b7cdccf0fabe9f047050846500915e7681d79a
+SHA256: 3253def9d49963e634f6b47b425af3c49b8e3e0759bf5635e1e742c67c3895ac
+Section: Tweaks
+Description: Removes Newsstand for real: patches SpringBoard so Newsstand is disabled even in Safe Mode. Original SpringBoard is restored when you uninstall. iOS 6.
+Author: kesierzg
+Name: NoNewsForReal
+
+Package: pl.kesierzg.uncovered
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: mobilesubstrate, preferenceloader
+Conflicts: pl.kesierzg.locktunes
+Replaces: pl.kesierzg.locktunes
+Provides: pl.kesierzg.locktunes
+Filename: debs/pl.kesierzg.uncovered_1.0.1_iphoneos-arm.deb
+Size: 20288
+MD5sum: 3b7e9456abc59ef6596b8c6c7d085266
+SHA1: c8eef104fe91ae9fd3e685ced2b1884822912cb5
+SHA256: b9054c352b03b5d998ff3ccf624429e8fa564a9dfec18fa3e01cf02f2e0f90c7
+Section: Tweaks
+Description: Better now-playing lockscreen for iOS 6: clock in the status bar, a slim artist/title/album header so the artwork is not covered, and Music-style controls in place of slide to unlock on double-click Home.
+Author: kesierzg
+Name: Uncovered
+
 Package: pl.kesierzg.upnext
-Version: 0.2.0
+Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: kesierzg
 Depends: mobilesubstrate
 Conflicts: local.upnext
 Replaces: local.upnext
-Filename: debs/pl.kesierzg.upnext_0.2.0_iphoneos-arm.deb
-Size: 40372
-MD5sum: 0f8cea8b8a4dd6e15d2b8fb5aca9fc95
-SHA1: 3e951c6db44b8858757bff53477ed9c57524ea31
-SHA256: 24cf7865a4b8d5b8d0dc64b91ee27d48a0f04c0647e2d932dfc06e71707dfb63
+Filename: debs/pl.kesierzg.upnext_1.0.0_iphoneos-arm.deb
+Size: 32388
+MD5sum: 1f311c4ceffa85ba2ea8f68acfb1291c
+SHA1: 592e5f8915ca56333ecad29287de1817725f89be
+SHA256: 5f966d45b5d024bfd63159f4900fd6cba9b90051336843005bf048943ce6b2d9
 Section: Tweaks
 Description: Real play queue for the iOS 6 Music app (Up Next view, reorder, Play Next/Last)
 Author: kesierzg
