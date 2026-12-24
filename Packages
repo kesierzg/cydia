@@ -58,6 +58,21 @@ Description: Removes Newsstand for real: patches SpringBoard so Newsstand is dis
 Author: kesierzg
 Name: NoNewsForReal
 
+Package: pl.kesierzg.rawrsms
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: kesierzg
+Depends: mobilesubstrate
+Filename: debs/pl.kesierzg.rawrsms_0.0.1_iphoneos-arm.deb
+Size: 163740
+MD5sum: 5abce17d7349b12851d65cb95f6dd520
+SHA1: aae5d69fad5fd29c86302d59f157771fa0e8cef7
+SHA256: 2c42f488b4e4ec3b83f648b98c6c2e35592a884460343fb2be3725de4b45c06f
+Section: Tweaks
+Description: biteSMS features for the stock Messages app: Quick Reply, Quick Compose, schedules, templates, signature, privacy, passcode, auto-forward, themes and the iOS 6 group chat fix. Ad-free, for iOS 5 and 6.
+Author: kesierzg
+Name: rawrSMS
+
 Package: pl.kesierzg.uncovered
 Version: 1.0.1
 Architecture: iphoneos-arm
