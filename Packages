@@ -59,15 +59,16 @@ Author: kesierzg
 Name: NoNewsForReal
 
 Package: pl.kesierzg.rawrsms
-Version: 0.0.1
+Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: kesierzg
 Depends: mobilesubstrate
-Filename: debs/pl.kesierzg.rawrsms_0.0.1_iphoneos-arm.deb
-Size: 163740
-MD5sum: 5abce17d7349b12851d65cb95f6dd520
-SHA1: aae5d69fad5fd29c86302d59f157771fa0e8cef7
-SHA256: 2c42f488b4e4ec3b83f648b98c6c2e35592a884460343fb2be3725de4b45c06f
+Conflicts: bitesms
+Filename: debs/pl.kesierzg.rawrsms_1.0_iphoneos-arm.deb
+Size: 186668
+MD5sum: 4cd974176db5ebd614ac112c1bf746fb
+SHA1: 09e6fbc07e6535cbe85f7cb2c8ec264ae9b3ab22
+SHA256: 8a06db9b7a37eba20857fffa690a4a8fd6b72fdd4bcf064f8d2852f88c233bb7
 Section: Tweaks
 Description: biteSMS features for the stock Messages app: Quick Reply, Quick Compose, schedules, templates, signature, privacy, passcode, auto-forward, themes and the iOS 6 group chat fix. Ad-free, for iOS 5 and 6.
 Author: kesierzg
